@@ -77,7 +77,7 @@ header .banner-text h3 a {
    font-weight: bold;
 }
 header .banner-text h3 a:hover {
-   color: #377bf9;
+   color: #c72125;
 }
 header .banner-text hr {
    width: 60%;
@@ -111,7 +111,7 @@ header .download .button {
    color: #fff;
 }
 header .download .button:hover {
-   background: #377bf9;
+   background: #c72125;
    color: #fff;
 }
 header .download .button i {
@@ -132,7 +132,7 @@ header .social li {
    padding: 0;
 }
 header .social li a { color: #444; }
-header .social li a:hover { color: #377bf9; }
+header .social li a:hover { color: #c72125; }
 
 /* scrolldown link */
 header .scrolldown a {
@@ -155,7 +155,7 @@ header .scrolldown a {
    -o-transition: all .3s ease-in-out;
    transition: all .3s ease-in-out;
 }
-header .scrolldown a:hover { color: #377bf9; }
+header .scrolldown a:hover { color: #c72125; }
 
 /* primary navigation
 --------------------------------------------------------------------- */
@@ -218,7 +218,7 @@ ul#nav li a {
 }
 
 ul#nav li a:active { background-color: transparent !important; }
-ul#nav li.current a { color: #377bf9; }
+ul#nav li.current a { color: #c72125; }
 
 
 /* ------------------------------------------------------------------
@@ -240,10 +240,10 @@ ul#nav li.current a { color: #377bf9; }
    text-transform: uppercase;
    letter-spacing: 1px;
    padding-bottom: 11px;
-   border-bottom: 1px solid #377bf9;
+   border-bottom: 1px solid #c72125;
 }
 
-#projects a, #projects a:visited  { color: #377bf9; }
+#projects a, #projects a:visited  { color: #c72125; }
 #projects a:hover, #projects a:focus { color: #313131; }
 
 #projects h1 {
@@ -296,7 +296,7 @@ ul#nav li.current a { color: #377bf9; }
    text-transform: uppercase;
    letter-spacing: 1px;
    padding-bottom: 11px;
-   border-bottom: 1px solid #377bf9;
+   border-bottom: 1px solid #c72125;
 }
 
 #research aside {
@@ -309,7 +309,7 @@ ul#nav li.current a { color: #377bf9; }
    padding-bottom: 12px;
 }
 
-#research a.link, #research a.link:visited  { color: #377bf9; }
+#research a.link, #research a.link:visited  { color: #c72125; }
 #research a.link:hover, #research a.link:focus { color: #fff; }
 
 #research h2 {
@@ -356,10 +356,10 @@ ul#nav li.current a { color: #377bf9; }
    text-transform: uppercase;
    letter-spacing: 1px;
    padding-bottom: 11px;
-   border-bottom: 1px solid #377bf9;
+   border-bottom: 1px solid #c72125;
 }
 
-#publications a, #publications a:visited  { color: #377bf9; }
+#publications a, #publications a:visited  { color: #c72125; }
 #publications a:hover, #publications a:focus { color: #313131; }
 
 #publications h1 {
@@ -368,7 +368,7 @@ ul#nav li.current a { color: #377bf9; }
    letter-spacing: 1px;
 }
 #publications h1 span {
-   border-bottom: 3px solid #377bf9;
+   border-bottom: 3px solid #c72125;
    padding-bottom: 3px;
 }
 #publications h3 {
@@ -563,10 +563,10 @@ ul#nav li.current a { color: #377bf9; }
    text-transform: uppercase;
    letter-spacing: 1px;
    padding-bottom: 11px;
-   border-bottom: 1px solid #377bf9;
+   border-bottom: 1px solid #c72125;
 }
 
-#teaching a, #teaching a:visited  { color: #377bf9; }
+#teaching a, #teaching a:visited  { color: #c72125; }
 #teaching a:hover, #teaching a:focus { color: #313131; }
 
 #teaching h1 {
@@ -575,7 +575,7 @@ ul#nav li.current a { color: #377bf9; }
    letter-spacing: 1px;
 }
 #teaching h1 span {
-   border-bottom: 3px solid #377bf9;
+   border-bottom: 3px solid #c72125;
    padding-bottom: 3px;
 }
 #teaching h3 {
@@ -631,10 +631,10 @@ ul#nav li.current a { color: #377bf9; }
    text-transform: uppercase;
    letter-spacing: 1px;
    padding-bottom: 11px;
-   border-bottom: 1px solid #377bf9;
+   border-bottom: 1px solid #c72125;
 }
 
-#grants a, #grants a:visited  { color: #377bf9; }
+#grants a, #grants a:visited  { color: #c72125; }
 #grants a:hover, #grants a:focus { color: #313131; }
 
 #grants h1:before {
@@ -695,12 +695,12 @@ ul#nav li.current a { color: #377bf9; }
    text-transform: uppercase;
    letter-spacing: 1px;
    padding-bottom: 11px;
-   border-bottom: 1px solid #377bf9;
+   border-bottom: 1px solid #c72125;
 }
 
 #contact .section-head { margin-bottom: 42px; }
 
-#contact a, #contact a:visited  { color: #377bf9; }
+#contact a, #contact a:visited  { color: #c72125; }
 #contact a:hover, #contact a:focus { color: #fff; }
 
 #contact h1 {
@@ -765,7 +765,7 @@ ul#nav li.current a { color: #377bf9; }
 #contact textarea:focus,
 #contact select:focus {
 	color: #fff;
-	background-color: #377bf9;
+	background-color: #c72125;
 }
 #contact button.submit {
 	text-transform: uppercase;
@@ -784,7 +784,7 @@ ul#nav li.current a { color: #377bf9; }
 	background: #fff;
 }
 #contact span.required {
-	color: #377bf9;
+	color: #c72125;
 	font-size: 13px;
 }
 #message-warning, #message-success {
@@ -796,7 +796,7 @@ ul#nav li.current a { color: #377bf9; }
    margin-left: 26%;
 }
 #message-warning { color: #D72828; }
-#message-success { color: #377bf9; }
+#message-success { color: #c72125; }
 
 #message-warning i,
 #message-success i {
@@ -843,7 +843,7 @@ footer .copyright li:before {
     content: "\2022";
     padding-left: 10px;
     padding-right: 12px;
-    color: #377bf9;
+    color: #c72125;
 }
 footer .copyright  li:first-child:before {
     display: none;
@@ -860,7 +860,7 @@ footer .social-links li {
     margin: 0;
     padding: 0;
     margin-left: 42px;
-    color: #377bf9;
+    color: #c72125;
 }
 
 footer .social-links li:first-child { margin-left: 0; }
@@ -891,5 +891,5 @@ footer .social-links li:first-child { margin-left: 0; }
    line-height: 60px;
  	border-radius: 100%;
 }
-#go-top a:hover { background-color: #377bf9; }
+#go-top a:hover { background-color: #c72125; }
 
