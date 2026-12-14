@@ -33,9 +33,12 @@ header {
    height: 800px;
    min-height: 500px;
    width: 100%;
-   background: #161415 url(../images/header-background.jpg) no-repeat top center;
+   background: #161415;
+   background-image: linear-gradient(rgba(10, 10, 10, .55), rgba(10, 10, 10, .62)), url(../images/header-background.jpg);
+   background-repeat: no-repeat;
+   background-position: center center;
    background-size: cover !important;
-	-webkit-background-size: cover !important;
+   -webkit-background-size: cover !important;
    text-align: center;
    overflow: hidden;
 }
@@ -60,20 +63,19 @@ header .banner-text { width: 100%; }
 header .banner-text h1 {
    font: 60px/1.1em 'opensans-bold', sans-serif;
    /*color: #fff;*/
-   color: #313131;
+   color: #fff;
    letter-spacing: -2px;
    margin: 0 auto 18px auto;
    text-shadow: 0px 1px 3px rgba(0, 0, 0, .8);
 }
 header .banner-text h3 {
    font: 16px/1.9em 'librebaskerville-regular', serif;
-   /*color: #D3D3D3;*/
-   color: #525252;
+   color: #fff;
    margin: 0 auto 12px auto;
-   text-shadow: 0px 1px 2px rgba(0, 0, 0, .5);
+   text-shadow: 0px 1px 2px rgba(0, 0, 0, .9), 0px 0px 12px rgba(0, 0, 0, .6);
 }
 header .banner-text h3 a {
-   color: #525252;
+   color: #fff;
    font-weight: bold;
 }
 header .banner-text h3 a:hover {
@@ -131,7 +133,7 @@ header .social li {
    margin: 0 15px;
    padding: 0;
 }
-header .social li a { color: #444; }
+header .social li a { color: #fff; }
 header .social li a:hover { color: #c72125; }
 
 /* scrolldown link */
@@ -146,8 +148,7 @@ header .scrolldown a {
    width: 42px;
    font-size: 42px;
    line-height: 42px;
-   /*color: #fff;*/
-   color: #444;
+   color: #fff;
    border-radius: 100%;
 
    -webkit-transition: all .3s ease-in-out;
